@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Youzan course downloader",
+    "description": "Download purchased Youzan knowledge-shop courses from a WeChat Official Account article for offline personal study. Adds two tools, youzan_course_list and youzan_course_download: list a course with lesson numbers, durations and purchase status, then save videos as MP4 plus document handouts. On Windows it reads the logged-in WeChat 4 browser session locally to confirm purchase access; a cookieFile JSON may be supplied instead. It makes network requests to Youzan course APIs and the video CDN and needs Python 3, requests, cryptography and ffmpeg (or imageio-ffmpeg). Items without detected purchased access are refused. Use only with content your own account has purchased."
+  }
+}

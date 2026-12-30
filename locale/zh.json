@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "有赞课程离线下载器",
+    "description": "把公众号里已购买的有赞（Youzan）知识店铺课程下载到本地。添加 youzan_course_list 与 youzan_course_download 两个工具：先用课程链接列目录（编号、时长、已购状态），再按编号保存视频 MP4 和讲义 PDF。在 Windows 上会读取本机已登录的微信 4 浏览器会话来确认已购权限，也可选择 cookieFile 指定的 Cookie JSON；会联网请求有赞课程接口和视频 CDN，需要本机有 Python 3、requests、cryptography 以及 ffmpeg（或 imageio-ffmpeg）。未检测到已购权限的条目会被拒绝。仅用于本人已购内容的个人离线学习。"
+  }
+}

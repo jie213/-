@@ -1,0 +1,5 @@
+# DSH bundle patch: add the Host-only Youzan course downloader plugin.
+# The package is installed by the DSH profile; row names use the package name.
+- insert:
+    - id: youzan-course-downloader
+      name: dsh-plugin-youzan-course-downloader
